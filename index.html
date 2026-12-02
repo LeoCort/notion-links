@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Abriendo enlaces...</title>
+</head>
+<body>
+  <p>Abriendo tus páginas... Si solo se abrió una, permite las ventanas emergentes en la barra de direcciones y recarga.</p>
+  <script>
+    const urls = [
+      "https://campusvirtual.frm.utn.edu.ar",
+      "https://drive.google.com/drive/folders/1r0aZg0O3Urcc7jPdiEi3hlTk-JNjY53M?usp=drive_link",
+	"https://drive.google.com/file/d/1cdlvGh9JXqNaZGKRsb96reQWw17MsOXq/view?usp=drive_link",
+	"https://gemini.google.com/app"
+	
+    ];
+
+    urls.forEach(url => window.open(url, "_blank"));
+  </script>
+</body>
+</html>
